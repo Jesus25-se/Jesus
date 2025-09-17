@@ -1,0 +1,75 @@
+<html lang="es">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Página de ejemplo — Subir a GitHub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="container">
+<h1>Mi página de ejemplo</h1>
+<p class="tagline">Una página simple lista para subir a GitHub</p>
+</header>
+
+
+<nav class="container">
+<ul class="menu">
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+
+<main class="container" id="inicio">
+<section class="hero">
+<h2>Bienvenido</h2>
+<p>Esta es una plantilla minimalista con HTML, CSS y un archivo externo <code>javascript.js</code>.</p>
+<p>Fecha actual: <span id="fecha"></span></p>
+</section>
+
+
+<section id="servicios" class="grid">
+<article class="card">
+<h3>Diseño</h3>
+<p>Diseños limpias y fáciles de leer.</p>
+</article>
+
+
+<article class="card">
+<h3>Desarrollo</h3>
+<p>Código claro y modular listo para Git.</p>
+</article>
+
+
+<article class="card">
+<h3>Soporte</h3>
+<p>Documentación breve e instrucciones de despliegue.</p>
+</article>
+</section>
+
+
+<section id="contacto">
+<h2>Contacto</h2>
+<form class="contact-form" onsubmit="return false;">
+<label for="nombre">Nombre</label>
+<input id="nombre" name="nombre" placeholder="Tu nombre" />
+
+
+<label for="email">Email</label>
+<input id="email" name="email" placeholder="tu@ejemplo.com" />
+
+
+<button id="btnEnviar">Enviar</button>
+</form>
+</section>
+</main>
+
+
+<footer class="container">
+<p>Hecho con ❤️ — <span id="anio"></span></p>
+</footer>
+
+
+<script src="javascript.js"></script>
+</body>
+</html>
